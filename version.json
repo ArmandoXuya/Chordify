@@ -1,0 +1,14 @@
+{
+  "version": "7.2",
+  "codigo": 2,
+  "fecha": "2026-12-14",
+  "notas": [
+    "Las versiones nuevas se descargan e instalan desde la misma app",
+    "Chordify ya está para iPhone, iPad y computadora: armandoxuya.github.io/Chordify/app",
+    "Escalas y armonías corregidas",
+    "Registro de usuarios con mensajes de error claros",
+    "Tu sesión se mantiene abierta sin guardar tu contraseña",
+    "Arreglo en las fechas de fin de año"
+  ],
+  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v7.2/Chordify-7.2.apk"
+}
