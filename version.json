@@ -1,13 +1,13 @@
 {
-  "version": "7.7",
-  "codigo": 7,
+  "version": "7.8",
+  "codigo": 8,
   "fecha": "2026-12-15",
   "notas": [
-    "Nuevo: escucha tus voces. Toca la melodía con la 2ª y 3ª voz juntas antes del ensayo",
-    "Cada instrumento suena con su timbre: trompeta, trombón, saxos, clarinete y violín",
-    "Escucha las escalas con ▶ y toca cada acorde de la escala para oírlo",
-    "En el transportador: escucha tu texto, y al elegir un tono suena su acorde",
-    "La app pesa menos: quitamos código y archivos que ya no se usaban"
+    "Sonido real: ahora escuchas grabaciones de saxofón, trompeta, trombón, clarinete, violín y piano",
+    "Ritmo: dale a cada nota 1, ½, 2 o más tiempos, y elige la velocidad",
+    "Lee la melodía de una foto también en Voces",
+    "Compartir por WhatsApp las voces o tu texto transportado",
+    "Pegar con un toque lo que copiaste"
   ],
-  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v7.7/Chordify-7.7.apk"
+  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v7.8/Chordify-7.8.apk"
 }

@@ -1,0 +1,7 @@
+Sonidos de instrumentos de Chordify
+-----------------------------------
+Muestras grabadas de instrumentos reales tomadas de "tonejs-instruments"
+(https://github.com/nbrosowsky/tonejs-instruments), publicadas en npm por
+Makefully Studios con licencia MIT. Las grabaciones originales provienen de
+colecciones libres de muestras orquestales (Philharmonia Orchestra y otras).
+Para Chordify se recortaron, se pasaron a mono y se comprimieron.
