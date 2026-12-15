@@ -1,13 +1,13 @@
 {
-  "version": "7.5",
-  "codigo": 5,
+  "version": "7.6",
+  "codigo": 6,
   "fecha": "2026-12-15",
   "notas": [
-    "Entrada nueva: un teclado te da la bienvenida con un arpegio",
-    "Mis notas renovadas: las fijadas siempre arriba y un editor a pantalla completa",
-    "Registro de cantos renovado: los tonos se ven como teclas y cada cambio dice cuánto sube o baja",
-    "Elige el tono de cada canto tocando teclas, sin listas",
-    "Al guardar una nota o un canto, la ventana se cierra sola"
+    "Nuevo: Voces. Pega una melodía y Chordify arma la 2ª y 3ª voz dentro del tono",
+    "Cada voz sale escrita para el instrumento que la toca: trompeta, trombón, saxos, clarinete o violín",
+    "Armonía cerrada o abierta, y puedes corregir el tono si hace falta",
+    "Nuevos instrumentos: violín, saxo tenor, clarinete y trombón",
+    "Convertir entre instrumentos ahora es elegir 'Escrito para' y 'Para tocar en'"
   ],
-  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v7.5/Chordify-7.5.apk"
+  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v7.6/Chordify-7.6.apk"
 }

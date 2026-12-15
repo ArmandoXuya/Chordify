@@ -8,6 +8,14 @@
         "grupo": "herramientas"
     },
     {
+        "icon": "layers-outline",
+        "name": "Voces",
+        "redirecTo": "/voces",
+        "descrip": "2ª y 3ª voz para tus instrumentos",
+        "color": "danger",
+        "grupo": "herramientas"
+    },
+    {
         "icon": "receipt-outline",
         "name": "Mis notas",
         "redirecTo": "/misnotas",
