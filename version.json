@@ -1,15 +1,13 @@
 {
-  "version": "7.4",
-  "codigo": 4,
+  "version": "7.5",
+  "codigo": 5,
   "fecha": "2026-12-15",
   "notas": [
-    " - Actualizador: con la 7.2 instalada > Ajustes (engrane) >",
-    "Buscar actualización > Actualizar.",
-    "- Foto en Android: Transportador > Leer de una foto > Tomar foto de un",
-    "  cifrado > debe aparecer el texto con los acordes encima de la letra.",
-    "  La primera vez Android pide permiso para las fotos.",
-    "- Foto en web: abre armandoxuya.github.io/Chordify/app con internet > Leer de una foto > elige una imagen.",
-    "- Tema: Ajustes > Oscuro / Claro / Automático. Se recuerda al reabrir."
+    "Entrada nueva: un teclado te da la bienvenida con un arpegio",
+    "Mis notas renovadas: las fijadas siempre arriba y un editor a pantalla completa",
+    "Registro de cantos renovado: los tonos se ven como teclas y cada cambio dice cuánto sube o baja",
+    "Elige el tono de cada canto tocando teclas, sin listas",
+    "Al guardar una nota o un canto, la ventana se cierra sola"
   ],
-  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v7.4/Chordify-7.4.apk"
+  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v7.5/Chordify-7.5.apk"
 }

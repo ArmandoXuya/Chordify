@@ -1,14 +1,10 @@
 [
-
     {
-        "codigo":"ad",
-        "descripcion":"Adoracion"
-       
+        "codigo": "ad",
+        "descripcion": "Adoración"
     },
     {
-        "codigo":"al",
-        "descripcion":"Alabanza"
-       
+        "codigo": "al",
+        "descripcion": "Alabanza"
     }
-
 ]
