@@ -1,13 +1,13 @@
 {
-  "version": "7.6",
-  "codigo": 6,
+  "version": "7.7",
+  "codigo": 7,
   "fecha": "2026-12-15",
   "notas": [
-    "Nuevo: Voces. Pega una melodía y Chordify arma la 2ª y 3ª voz dentro del tono",
-    "Cada voz sale escrita para el instrumento que la toca: trompeta, trombón, saxos, clarinete o violín",
-    "Armonía cerrada o abierta, y puedes corregir el tono si hace falta",
-    "Nuevos instrumentos: violín, saxo tenor, clarinete y trombón",
-    "Convertir entre instrumentos ahora es elegir 'Escrito para' y 'Para tocar en'"
+    "Nuevo: escucha tus voces. Toca la melodía con la 2ª y 3ª voz juntas antes del ensayo",
+    "Cada instrumento suena con su timbre: trompeta, trombón, saxos, clarinete y violín",
+    "Escucha las escalas con ▶ y toca cada acorde de la escala para oírlo",
+    "En el transportador: escucha tu texto, y al elegir un tono suena su acorde",
+    "La app pesa menos: quitamos código y archivos que ya no se usaban"
   ],
-  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v7.6/Chordify-7.6.apk"
+  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v7.7/Chordify-7.7.apk"
 }
