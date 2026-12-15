@@ -1,56 +1,58 @@
 [
-
-{
-    "icon":"trail-sign-outline",
-    "name":"Transportación",
-    "redirecTo":"/transponce",
-    "descrip":"Converte tus melodias",
-    "color":"danger"
-},
-{
-    "icon":"receipt-outline",
-    "name":"Mis Notas Personales",
-    "redirecTo":"/misnotas",
-    "descrip":"Crea notas ",
-    "color":"primary"
-},
-{
-    "icon":"library-outline",
-    "name":"Registro de Cantos",
-    "redirecTo":"/registrocantos",
-    "descrip":"Crea un registro de las notas en que ejecutas tus cantos",
-    "color":"dark"
-},
-{
-
-"icon":"code-outline",
-"name":"Escalas Mayores",
-"redirecTo":"/escalamayor",
-"descrip":"Listado de Escalas Mayores ",
-"color":"secondary"
-},
-{
-
-"icon":"code-download-outline",
-"name":"Escalas Menores",
-"redirecTo":"/escalamenor",
-"descrip":"Listado de Escalas Menores ",
-"color":"tertiary"
-},
-{
-"icon":"barcode-outline",
-"name":"Escalas Blues",
-"redirecTo":"/escalabluess",
-"descrip":"Listado de Escalas Blues ",
-"color":"success"
-},
-
-{
-"icon":"analytics-outline",
-"name":"Escalas Arabes",
-"redirecTo":"/escala-arabe",
-"descrip":"Listado de Escalas Arabes ",
-"color":"warning"
-}
-
+    {
+        "icon": "trail-sign-outline",
+        "name": "Transportador",
+        "redirecTo": "/transponce",
+        "descrip": "Cambia el tono de notas y acordes",
+        "color": "danger",
+        "grupo": "herramientas"
+    },
+    {
+        "icon": "receipt-outline",
+        "name": "Mis notas",
+        "redirecTo": "/misnotas",
+        "descrip": "Tus notas personales",
+        "color": "primary",
+        "grupo": "herramientas"
+    },
+    {
+        "icon": "library-outline",
+        "name": "Registro de cantos",
+        "redirecTo": "/registrocantos",
+        "descrip": "En qué tono tocan cada canto",
+        "color": "dark",
+        "grupo": "herramientas"
+    },
+    {
+        "icon": "code-outline",
+        "name": "Mayores",
+        "redirecTo": "/escalamayor",
+        "descrip": "Listado de Escalas Mayores ",
+        "color": "secondary",
+        "grupo": "escalas"
+    },
+    {
+        "icon": "code-download-outline",
+        "name": "Menores",
+        "redirecTo": "/escalamenor",
+        "descrip": "Listado de Escalas Menores ",
+        "color": "tertiary",
+        "grupo": "escalas"
+    },
+    {
+        "icon": "barcode-outline",
+        "name": "Blues",
+        "redirecTo": "/escalabluess",
+        "descrip": "Listado de Escalas Blues ",
+        "color": "success",
+        "grupo": "escalas"
+    },
+    {
+        "icon": "analytics-outline",
+        "name": "Árabes",
+        "redirecTo": "/escala-arabe",
+        "descrip": "Listado de Escalas Arabes ",
+        "color": "warning",
+        "grupo": "escalas"
+    }
 ]

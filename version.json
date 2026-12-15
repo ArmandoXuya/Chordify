@@ -1,14 +1,13 @@
 {
-  "version": "7.2",
-  "codigo": 2,
-  "fecha": "2026-12-14",
+  "version": "7.3",
+  "codigo": 3,
+  "fecha": "2026-12-15",
   "notas": [
-    "Las versiones nuevas se descargan e instalan desde la misma app",
-    "Chordify ya está para iPhone, iPad y computadora: armandoxuya.github.io/Chordify/app",
-    "Escalas y armonías corregidas",
-    "Registro de usuarios con mensajes de error claros",
-    "Tu sesión se mantiene abierta sin guardar tu contraseña",
-    "Arreglo en las fechas de fin de año"
+    "Diseño renovado: menú nuevo, escalas como teclas de piano y acordes de cada escala con su grado",
+    "Transportador nuevo: elige el tono en un teclado y ahora entiende acordes (Am, C7, F#m7, D/F#…)",
+    "Pega un canto completo: cambia los acordes y deja la letra intacta",
+    "Acepta notas pegadas (ABC), en minúsculas, con bemoles, en solfeo (Do Re Mi) y separadas por comas, puntos o guiones",
+    "Reconoce el tono y escribe con bemoles o sostenidos según corresponda"
   ],
-  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v7.2/Chordify-7.2.apk"
+  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v7.3/Chordify-7.3.apk"
 }
