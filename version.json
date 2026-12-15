@@ -1,13 +1,12 @@
 {
-  "version": "7.8",
-  "codigo": 8,
+  "version": "7.9",
+  "codigo": 9,
   "fecha": "2026-12-15",
   "notas": [
-    "Sonido real: ahora escuchas grabaciones de saxofón, trompeta, trombón, clarinete, violín y piano",
-    "Ritmo: dale a cada nota 1, ½, 2 o más tiempos, y elige la velocidad",
-    "Lee la melodía de una foto también en Voces",
-    "Compartir por WhatsApp las voces o tu texto transportado",
-    "Pegar con un toque lo que copiaste"
+    "Registro de cantos: guarda el cifrado o la melodía de cada canto",
+    "Toca un canto y ábrelo ya en su tono original, Cambio 1 o Cambio 2",
+    "Desde el canto: escúchalo, compártelo o mándalo al Transportador o a Voces",
+    "Pega o lee de una foto el cifrado al registrar un canto"
   ],
-  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v7.8/Chordify-7.8.apk"
+  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v7.9/Chordify-7.9.apk"
 }
