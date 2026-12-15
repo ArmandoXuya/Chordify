@@ -1,12 +1,11 @@
 {
-  "version": "7.9",
-  "codigo": 9,
+  "version": "8.0",
+  "codigo": 10,
   "fecha": "2026-12-15",
   "notas": [
-    "Registro de cantos: guarda el cifrado o la melodía de cada canto",
-    "Toca un canto y ábrelo ya en su tono original, Cambio 1 o Cambio 2",
-    "Desde el canto: escúchalo, compártelo o mándalo al Transportador o a Voces",
-    "Pega o lee de una foto el cifrado al registrar un canto"
+    "Motor nuevo: Chordify ahora corre sobre Capacitor 8, listo para Android 15 y 16",
+    "La app usa toda la pantalla y la hora y la batería se ven bien en tema claro y oscuro",
+    "Más rápida y segura por dentro"
   ],
-  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v7.9/Chordify-7.9.apk"
+  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v8.0/Chordify-8.0.apk"
 }
