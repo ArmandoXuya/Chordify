@@ -1,13 +1,10 @@
 {
-  "version": "8.2",
-  "codigo": 12,
+  "version": "8.3",
+  "codigo": 13,
   "fecha": "2026-12-16",
   "notas": [
-    "Traer de Keep ahora guarda cientos de notas sin trabarse",
-    "Si una nota no se puede guardar, te dice cuál y por qué, y las demás sí entran",
-    "Los textos largos en Transportador y Voces ya se pueden bajar hasta el final",
-    "Voces tiene botón para limpiar la melodía",
-    "Copia cualquier escala y sus acordes para pegarlos donde quieras"
+    "Visita guiada: la primera vez que entras te enseña todo lo que puedes hacer (y la vuelves a ver en Ajustes)",
+    "Traer de Keep: pasos más claros, botón que abre Google Takeout y preguntas frecuentes"
   ],
-  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v8.2/Chordify-8.2.apk"
+  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v8.3/Chordify-8.3.apk"
 }
