@@ -1,13 +1,13 @@
 {
-  "version": "8.1",
-  "codigo": 11,
+  "version": "8.2",
+  "codigo": 12,
   "fecha": "2026-12-16",
   "notas": [
-    "Trae tus notas de Google Keep: con etiquetas, fijadas, archivadas y colores",
-    "Comparte una nota desde Keep (o cualquier app) a Chordify y elige qué hacer con ella",
-    "Mis notas ahora tiene etiquetas, archivo y filtros",
-    "Cualquier nota se puede transportar, sacarle voces o pasarla al Registro de cantos",
-    "Ahora puedes cambiar tu contraseña desde Ajustes"
+    "Traer de Keep ahora guarda cientos de notas sin trabarse",
+    "Si una nota no se puede guardar, te dice cuál y por qué, y las demás sí entran",
+    "Los textos largos en Transportador y Voces ya se pueden bajar hasta el final",
+    "Voces tiene botón para limpiar la melodía",
+    "Copia cualquier escala y sus acordes para pegarlos donde quieras"
   ],
-  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v8.1/Chordify-8.1.apk"
+  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v8.2/Chordify-8.2.apk"
 }
