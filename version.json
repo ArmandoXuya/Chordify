@@ -1,11 +1,13 @@
 {
-  "version": "8.0",
-  "codigo": 10,
-  "fecha": "2026-12-15",
+  "version": "8.1",
+  "codigo": 11,
+  "fecha": "2026-12-16",
   "notas": [
-    "Motor nuevo: Chordify ahora corre sobre Capacitor 8, listo para Android 15 y 16",
-    "La app usa toda la pantalla y la hora y la batería se ven bien en tema claro y oscuro",
-    "Más rápida y segura por dentro"
+    "Trae tus notas de Google Keep: con etiquetas, fijadas, archivadas y colores",
+    "Comparte una nota desde Keep (o cualquier app) a Chordify y elige qué hacer con ella",
+    "Mis notas ahora tiene etiquetas, archivo y filtros",
+    "Cualquier nota se puede transportar, sacarle voces o pasarla al Registro de cantos",
+    "Ahora puedes cambiar tu contraseña desde Ajustes"
   ],
-  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v8.0/Chordify-8.0.apk"
+  "apk": "https://github.com/ArmandoXuya/Chordify/releases/download/v8.1/Chordify-8.1.apk"
 }
